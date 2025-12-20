@@ -38,20 +38,6 @@ This repository contains a **Support Vector Machine (SVM) implementation from sc
 
 We implement a **linear SVM** using the primal formulation.
 
-### Objective Function
-
-Minimize:
-
-[
-\frac{1}{2} ||w||^2 + \lambda \sum_{i=1}^{m} \max(0, 1 - y_i (w^T x_i + b))
-]
-
-Where:
-
-* `w` → weight vector
-* `b` → bias
-* `λ` → regularization parameter
-* `yᵢ ∈ {+1, -1}`
 
 ---
 
